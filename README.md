@@ -12,13 +12,14 @@ Our goal is to bridge the gap between learners and opportunities, making career 
 
 ## 👥 Team Members
 
-- Habiba Tamer — UI/UX Designer
-- Salma Sameh — UI/UX Designer
-- Nora Elsayed — UI/UX Designer
-- Yara Hussein — UI/UX Designer
+- Habiba Tamer — UX Research & UI Design
+- Salma Sameh — UX Research & UI Design
+- Nora Elsayed — UX Research & UI Design
+- Yara Hussein — UX Research & UI Design
 
 - Instructor: Ahmed Abozyada
 
 ## 🔗 Project Links
 
 - UX Research & User Flows (FigJam): [https://www.figma.com/board/n7Eae4MURwDaLj16XVPeLn/Gradution-Depi?node-id=0-1&t=8cIH4nVC6yEHfgk6-1]
+- UI Design (Figma) : [https://www.figma.com/design/OtP8TDDmL0KFfoiCqlNnr2/Gradution-Design?node-id=0-1&t=exi0xzL1CLCG5lmw-1]
